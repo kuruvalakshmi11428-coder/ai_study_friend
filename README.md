@@ -1,13 +1,19 @@
+#Hi, I'm Lakshmi
+B.TECH ECE|1st year student
+Interested in Software Development & AI
+Python|C| Beginner in Generative AI
+Learning by building realtime Projects.
 
-# Study Assistant(python)
+#Skills
+-C Programming
+-Python
+-Git&Github
+##Projects
+-AI study assistant
+-Python-based apps
 
-A simple Python-based study assistant that helps students organize learning tasks and improve productivity..improve skills..
-##Features
--Interactive input based assistant
--beginner-friendly Python logic
--Easily extendable to AI features
+Repo:# Study Assistant(python)
 
-##Tech Used
--Python3
-## Author
-Lakshmi(B.tech ECE, 1st Year)
+A simple Python-based study assistant that helps students organize learning tasks and improve productivity..improve skills
+
+Always learn something new..and searching on intrested one.
